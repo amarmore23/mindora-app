@@ -1,0 +1,46 @@
+name: mindora
+description: "Play. Learn. Grow. - Educational app for children"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  audioplayers: ^6.1.0
+  image_picker: ^1.2.4
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.8
+  video_player: ^2.9.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/sounds/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/mindora_logo_3d.png"
+  adaptive_icon_background: "#2E1065"
+  adaptive_icon_foreground: "assets/images/mindora_logo_3d.png"
+
+flutter_native_splash:
+  color: "#2E1065"
+  image: "assets/images/mindora_logo_3d.png"
+  android_12:
+    color: "#2E1065"
+    image: "assets/images/mindora_logo_3d.png"
+    icon_background_color: "#2E1065"
